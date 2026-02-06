@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | CP-Folio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./static/style.css">
+</head>
+<body data-page-title="Home">
+    <header class="site-header">
+      <div class="shell">
+        <div class="brand">
+          <a class="brand__link" id="username_ind" href="./index.html">CP-Folio</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="./index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="./pages/contests.html">Contests</a></li>
+            <li class="nav__item"><a class="nav__link" href="./pages/practise.html">Practice</a></li>
+            <li class="nav__item"><a class="nav__link" href="./pages/sprints.html">Sprints</a></li>
+            <li class="nav__item"><a class="nav__link" href="./pages/virtual-contests.html">Virtual Contests</a></li>
+            <li class="nav__item"><a class="nav__link" href="./pages/all.html">All Problems</a></li>
+            <li class="nav__item"><a class="nav__link" href="./pages/Help.html">Help</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="main-section">
+        <div class="shell">
+          <h1 class="section-title">Progress Stats</h1>
+          <p class="section-lead">Live counts pulled from your CP-CODE workspace.</p>
+          <div class="stats-grid" id="stats-grid">
+            <article class="stat-card">
+              <div class="stat-card__label">Total problems solved</div>
+              <div class="stat-card__value" id="stat-total-problems">0</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__label">Practice problems</div>
+              <div class="stat-card__value" id="stat-practice-problems">0</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__label">Contest problems</div>
+              <div class="stat-card__value" id="stat-contest-problems">0</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__label">Sprint problems</div>
+              <div class="stat-card__value" id="stat-sprint-problems">0</div>
+            </article>
+            <article class="stat-card">
+              <div class="stat-card__label">Virtual contest problems</div>
+              <div class="stat-card__value" id="stat-virtual-problems">0</div>
+            </article>
+            <a class="stat-card stat-card--cf" id="cf-profile-link" href="#" target="_blank" rel="noreferrer noopener" aria-label="Open Codeforces profile">
+              <div class="stat-card__label">Codeforces profile</div>
+              <div class="stat-card__value stat-card__value--cf">Open</div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="main-section">
+        <div class="shell">
+          <h2 class="section-title">Language Mix</h2>
+          <p class="section-lead">Share of languages used across all solved problems.</p>
+          <div class="lang-block">
+            <header class="lang-block__header">Languages</header>
+            <div class="lang-bar" id="lang-overall"></div>
+            <ul class="lang-legend" id="legend-overall"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="main-section">
+        <div class="shell">
+          <h2 class="section-title">Recent Problems</h2>
+          <p class="section-lead">Most recent problems by category.</p>
+          <div class="recent-grid">
+            <article class="recent-block">
+              <header class="recent-block__header">Practice</header>
+              <ul class="recent-list" id="recent-practice"></ul>
+              <div class="recent-block__footer">
+                <a class="button button--ghost recent-more" href="./pages/practise.html">View all</a>
+              </div>
+            </article>
+            <article class="recent-block">
+              <header class="recent-block__header">Contests</header>
+              <ul class="recent-list" id="recent-contests"></ul>
+              <div class="recent-block__footer">
+                <a class="button button--ghost recent-more" href="./pages/contests.html">View all</a>
+              </div>
+            </article>
+            <article class="recent-block">
+              <header class="recent-block__header">Virtual Contests</header>
+              <ul class="recent-list" id="recent-virtual"></ul>
+              <div class="recent-block__footer">
+                <a class="button button--ghost recent-more" href="./pages/virtual-contests.html">View all</a>
+              </div>
+            </article>
+            <article class="recent-block">
+              <header class="recent-block__header">Sprints</header>
+              <ul class="recent-list" id="recent-sprints"></ul>
+              <div class="recent-block__footer">
+                <a class="button button--ghost recent-more" href="./pages/sprints.html">View all</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p class="footer__text" id="footer-text"></p>
+      </div>
+    </footer>
+
+    <script src="./scripts/script.js" defer></script>
+</body>
+</html>
